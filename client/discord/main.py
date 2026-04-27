@@ -16,7 +16,7 @@ DB_CONFIG = {
 DISCORD_CHANNEL_ID = 1368689969752838276  # Remplace par l'ID du canal Discord
 
 # Ton token
-DISCORD_TOKEN = 'MTM2ODY4Nzg1MzU2Mjc1NzI3MQ.GHkGkm._GX440GXuvCFjsmIJjCOmZoBRbJQV4DlyUgQWY'
+DISCORD_TOKEN = 'MTM2ODY4NzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXBRbJQV4DlyUgQWY' # TOKEN INACTIF ^^
 
 intents = discord.Intents.default()
 intents.message_content = True
